@@ -1,1 +1,1 @@
-# Registro_Adqurir_Conocimiento
+# 22310271_Adqurir_Conocimiento
